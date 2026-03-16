@@ -1,8 +1,11 @@
+export const runtime = "nodejs"
+
 //Importa la conexion con la BD
-import prisma from "../../../lib/prisma"
+import { prisma } from "../../../lib/prisma"
 //Para enviar respuestas HTTP
 import { NextResponse } from "next/server"
 
+console.log("DATABASE_URL:", process.env.DATABASE_URL)
 
 export async function POST(req) {
     //Lee y obtiebe los datos ingresados
